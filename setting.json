@@ -1,7 +1,0 @@
-{
-  "github_mcp_connection": {
-    "github_token": "<your-github-token>",
-    "graphql_api_url": "https://api.github.com/graphql",
-    "rest_api_url": "https://api.github.com"
-  }
-}

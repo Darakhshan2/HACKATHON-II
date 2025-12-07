@@ -1,1 +1,8 @@
 .gemini/setting.json
+*.exe
+*.test
+vendor/
+*.out
+.vscode/
+*.log
+.env*

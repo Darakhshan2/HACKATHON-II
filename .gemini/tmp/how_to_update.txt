@@ -1,0 +1,25 @@
+You can update your todo items in two main ways:
+
+1. To change the **description** of a task, use the 'edit' command:
+   For Windows:
+     ./todo.exe edit <task_id> "<new description>"
+     e.g., ./todo.exe edit 1 "Buy organic groceries (and milk)"
+
+   For macOS/Linux:
+     ./todo edit <task_id> "<new description>"
+     e.g., ./todo edit 1 "Buy organic groceries (and milk)"
+
+   Replace <task_id> with the ID of the task you want to modify, and <new description> with the new text.
+
+2. To mark a task as **complete** (update its status), use the 'done' command:
+   For Windows:
+     ./todo.exe done <task_id>
+     e.g., ./todo.exe done 1
+
+   For macOS/Linux:
+     ./todo done <task_id>
+     e.g., ./todo done 1
+
+   Replace <task_id> with the ID of the task you want to mark as complete.
+
+Remember to build the application first if you haven't already.
